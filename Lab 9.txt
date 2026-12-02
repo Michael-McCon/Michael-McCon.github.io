@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>About Me</title>
+        <link rel="stylesheet" href="styles.css"/>
+    </head>
+    <body>
+        <h1>Welcome to my First Webpage!</h1>
+        <h2>About Me</h2>
+        <p> This is my first attempt at using Css to style a web page</p>
+        <img src="screenshot 2023-12-01 201952.png" alt="A picture I like" />
+        <ul>
+            <li>I like coding</li>
+            <li>I like learning HTML</li>
+        </ul>
+        <a href="https://www.google.com" target="_blank">Visit Google</a>
+    </body>
+</html>
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    color: darkgreen;
+    font-size: 18px;
+}
+
+img {
+   max-width: 100px;
+    display; block;
+    margin: auto;
+    border: 3px solid navy;
+}
+
+ul {
+    background-color: #f0f0f0;
+    padding: 20px 40px;
+    width: 200px;
+    margin: auto;
+}
